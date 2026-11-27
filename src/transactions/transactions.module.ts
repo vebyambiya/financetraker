@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { TransactionsService } from './transactions.service.js';
-import { TransactionsController } from './transactions.controller.ts';
+import { TransactionsController } from './transactions.controller';
 import { Transaction } from './entities/transaction.entity.js';
 import { Account } from '../accounts/entities/account.entity.js';
 import { Category } from '../categories/entities/category.entity.js';
